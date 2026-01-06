@@ -1,5 +1,5 @@
-import MultiStepForm from "./MultiStepForm";
+import MiniApps from "./MiniApps";
 
 export default function App() {
-  return <MultiStepForm />;
+  return <MiniApps />;
 }
